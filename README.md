@@ -207,6 +207,6 @@ This project is for educational and portfolio purposes. Financial institutions m
 
 ---
 
-## 👨‍💻 Portfolio Project
+##  Portfolio Project
 
 Built to demonstrate practical Python and financial-domain software development.
