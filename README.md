@@ -32,7 +32,7 @@ Built as a portfolio project to demonstrate practical Python, financial logic, p
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/financial-calculator-engine.git
@@ -73,7 +73,7 @@ streamlit run app.py
 
 ---
 
-## 📌 Example
+## Example
 
 ### Reducing-Balance EMI
 
@@ -123,7 +123,7 @@ Total Payable: ₹112,000.00
 
 ---
 
-## 🧮 RD Example
+##  RD Example
 
 ```python
 from src.rd_calculator import calculate_rd_maturity
@@ -148,7 +148,7 @@ The calculator returns:
 
 ---
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```text
 financial-calculator-engine/
@@ -174,7 +174,7 @@ financial-calculator-engine/
 
 ---
 
-## 🎯 What This Project Demonstrates
+##  What This Project Demonstrates
 
 This project is intentionally designed beyond a single notebook so that the code can be reused as a small financial software component.
 
@@ -201,7 +201,7 @@ This project is intentionally designed beyond a single notebook so that the code
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This project is for educational and portfolio purposes. Financial institutions may use different product-specific formulas, compounding conventions, rounding rules, taxes, fees, and regulatory requirements. Always verify calculations against the applicable financial product documentation.
 
