@@ -1,10 +1,10 @@
-# 💰 Financial Calculator Engine
+# Financial Calculator Engine
 
 A clean, modular **Python financial calculation engine** for loan and recurring-deposit calculations.
 
 Built as a portfolio project to demonstrate practical Python, financial logic, precision handling, validation, testing, and software structure.
 
-## ✨ Features
+##  Features
 
 ### Loan Calculator
 - Reducing-balance EMI
